@@ -1,7 +1,4 @@
 # Sidebar
-
-[Home](./Home)
-
 ## Getting Started
 - [Introduction](./Introduction)
 - [Installation Guide](./Installation-Guide)
