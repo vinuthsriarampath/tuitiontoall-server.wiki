@@ -1,8 +1,7 @@
 ---
 ## 📌 Need Help?
 For any questions or issues, feel free to:
-- Check the [FAQ](./FAQ)
-- Open a [GitHub Issue](https://github.com/your-repo/issues)
+- Open a [GitHub Issue](https://github.com/vinuthsriarampath/TuituionToAll-server/issues)
 - Contact the Maintainers
 
 ## 💡 Contribute
