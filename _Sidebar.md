@@ -1,4 +1,3 @@
-# Sidebar
 ## Getting Started
 - [Introduction](./Introduction)
 - [Installation Guide](./Installation-Guide)
