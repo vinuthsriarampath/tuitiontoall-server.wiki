@@ -1,7 +1,5 @@
 ## Getting Started
-- [Introduction](./Introduction)
-- [Installation Guide](./Installation-Guide)
-- [Authentication](./Authentication)
+- [Introduction](./)
 
 ## API Documentation
 - [User Registration](./User-Registration)
