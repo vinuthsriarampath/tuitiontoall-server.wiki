@@ -4,8 +4,8 @@
 ## API Documentation
 - [User Registration](./User-Registration)
   - [Institute Registration](./User-Registration#institute-registration)
-  - [Teacher Registration](./Teacher-Registration)
-  - [Student Registration](./Student-Registration)
+  - [Teacher Registration](./User-Registration#teacher-registration)
+  - [Student Registration](./User-Registration#student-registration)
 - [User Login](./User-Login)
 
 
