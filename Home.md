@@ -1,5 +1,3 @@
-# TuitionToAll API Documentation
-
 ## Introduction
 Welcome to the **TuitionToAll API Documentation**. This API serves as the backend for the TuitionToAll project, a **centralized Learning Management System (LMS)** that connects **institutes, teachers, and students**. The API provides authentication, user management, and course-related functionalities.
 
