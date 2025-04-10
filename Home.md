@@ -37,6 +37,5 @@ To use this API, you need to send HTTP requests to the specified endpoints. Each
 ## Next Steps
 - [User Registration](./User-Registration)
 - [User Login](./User-Login)
-- [API Endpoints](./API-Reference)
 
 For any issues, feel free to create a GitHub issue or contribute to the repository!
