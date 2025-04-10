@@ -1,4 +1,3 @@
-## User Registration
 Users can register as an **Institute, Teacher, or Student** using the following API endpoints.
 
 ### **Institute Registration**
