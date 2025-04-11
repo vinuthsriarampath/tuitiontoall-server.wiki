@@ -18,13 +18,13 @@
   {
     "token": "YOUR_JWT_TOKEN",
     "user": {
-      "id": 5,
-      "firstName": "Vinuth",
-      "lastName": "Sri Arampath",
-      "dob": "2004-09-18",
-      "address": "75/6A Kottikawaththa Road, Gothatuwa New Town, Angoda",
-      "contact": "0719401853",
-      "email": "vinuthsriarampath.testing@outlook.com",
+      "id": 1,
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dob": "1111-11-11",
+      "address": "User Address",
+      "contact": "0000000000",
+      "email": "example@email.com",
       "role": "ROLE_STUDENT",
       "disabled": false
     } 
